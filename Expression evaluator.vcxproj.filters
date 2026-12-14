@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>inc</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="main.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="console.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="tokenizer.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="converter.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="evaluator.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="history.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="quiz.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="evaluator.inc">
+      <Filter>Header Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

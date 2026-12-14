@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+*.user
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lst
+*.log
+*.tlog
+Expressi.*/
+
+# Files the program creates while running
+history.txt
+highscore.dat
+
+# Visual Studio temporary build folder
+Expressi.*/
